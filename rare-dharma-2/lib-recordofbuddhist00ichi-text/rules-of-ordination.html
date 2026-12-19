@@ -1,0 +1,829 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-dharma-2/rare-dharma-2/lib-recordofbuddhist00ichi-text/rules-of-ordination.html">
+<link rel="prev" href="concerning-evacuation.html">
+<link rel="next" href="bathing-at-proper-times.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2216e468e8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>16. Rules of Ordination - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#161-rules-of-ordination" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+16. Rules of Ordination
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Record of the Buddhist Religion as Practised in India and the Malay Archipelago (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhist-practices-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Buddhist Practices in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+Abbreviations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-from-the-right-honourable-professor-f-max-muller.html" class="md-nav__link">
+<span class="md-ellipsis">
+Letter from the Right Honourable Professor F. Max Müller
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+General Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhist-schools.html" class="md-nav__link">
+<span class="md-ellipsis">
+Buddhist Schools
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-and-travels-of-i-tsing.html" class="md-nav__link">
+<span class="md-ellipsis">
+Life and Travels of I-Tsing
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-geographical-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+Notes on Geographical Names
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="date-of-i-tsing-s-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+Date of I-Tsing's Work
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tables-of-literary-men.html" class="md-nav__link">
+<span class="md-ellipsis">
+Tables of Literary Men
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-text.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Text
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-record-of-buddhist-practices-sent-home-from-the-southern.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. A Record of Buddhist Practices Sent Home from the Southern Sea
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="behaviour-towards-the-honoured.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Behaviour Towards the Honoured
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sitting-on-a-small-chair-at-dinner.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Sitting on a Small Chair at Dinner
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="distinction-between-pure-and-impure-food.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Distinction between Pure and Impure Food
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="two-jugs-for-keeping-water.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Two Jugs for Keeping Water
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="morning-inspection-of-water-as-to-insects.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Morning Inspection of Water as to Insects
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="use-of-tooth-woods.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Use of Tooth-Woods
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-about-the-upavasatha-day.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Rules about the Upavasatha-Day
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="necessary-food-and-clothing.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Necessary Food and Clothing
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mode-of-wearing-garments.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Mode of Wearing Garments
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-concerning-nun-s-dress-and-funeral.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Rules Concerning Nun's Dress and Funeral
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="consecrated-grounds.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Consecrated Grounds
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-summer-retreat-of-the-five-parishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Summer-Retreat of the Five Parishads
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="concerning-the-pravarana-day.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Concerning the Pravârana-Day
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="concerning-evacuation.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Concerning Evacuation
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+16. Rules of Ordination
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="rules-of-ordination.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+16. Rules of Ordination
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-rules-of-ordination" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 Rules of Ordination
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="bathing-at-proper-times.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Bathing at Proper Times
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-of-sleeping-and-resting.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Rules of Sleeping and Resting
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="worship-not-mutually-dependent.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Worship Not Mutually Dependent
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="behaviour-between-teacher-and-pupil.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Behaviour between Teacher and Pupil
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conduct-towards-strangers-or-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Conduct towards Strangers or Friends
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-symptoms-of-bodily-illness.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. On Symptoms of Bodily Illness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-on-giving-medicine.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Rules on Giving Medicine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hurtful-medical-treatment.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Hurtful Medical Treatment
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-turning-to-the-right-in-worship.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. On Turning to the Right in Worship
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-of-decorum.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Rules of Decorum
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ceremony-of-chanting.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. The Ceremony of Chanting
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-method-of-learning-in-the-west.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Method of Learning in the West
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rule-as-to-hair.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. The Rule as to Hair
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arrangement-of-affairs-after-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Arrangement of Affairs after Death
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="use-of-common-property-of-the-sangha.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Use of Common Property of the Sangha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-burning-of-the-body-is-unlawful.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. The Burning of the Body is Unlawful
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bystanders-become-guilty.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. The Bystanders Become Guilty
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="such-actions-are-unprecedented.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Such Actions are Unprecedented
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="names-of-the-books-which-are-referred-to-in-i-tsing-s-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+Names of the Books which are Referred to in I-Tsing's Works, but not found in the India Office Collection
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additional-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+Additional Notes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-rules-of-ordination" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 Rules of Ordination
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-16-rules-of-ordination">Chapter 16: Rules of Ordination<a class="headerlink" href="#chapter-16-rules-of-ordination" title="Permanent link">&para;</a></h1>
+<h2 id="161-rules-of-ordination">16.1 Rules of Ordination<a class="headerlink" href="#161-rules-of-ordination" title="Permanent link">&para;</a></h2>
+<p>outside and the error inside be wiped away, and the tying above and the binding below be equally cut off. With your body in quiet and with your mind in purity, the four actions2 of yours will never be troubled, and the three objects 3 of honour should always be friends.</p>
+<p>Then you are not an object of mockery among living men; how should you fear the angry look of the prince of Death (Yama)? We should tax our thoughts as to how to benefit the nine worlds of beings, and complete the good cause (for Buddhahood) through three long ages.</p>
+<p>If, as I earnestly hope, one man out of a million improve himself (by my words) I shall not be sorry for the difficulty and bitterness which I endured, during the two dozen years of my toil *.</p>
+<p>CHAPTER XIX.</p>
+<p>As to the ceremonies pertaining to admission to the priesthood (lit. ' the homelessness ') which are performed in the West, there are minute rules for them, all established by the Sage (Buddha), as can be fully seen in the 'One Hundred Karmas'4; but I shall briefly cite here some points only 5 concerning them. Any one who has turned his thoughts (to religion) and is desirous of being a priest (lit. 'a homeless ') enters the presence of a teacher of his own choice, and relates to him his wish. The teacher, through some means or other, inquires whether there is any impediment in the way; i.e. such as patricide, matricide, and the like.<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">1</a></sup><sup id="fnref:p165-2"><a class="footnote-ref" href="#fn:p165-2">2</a></sup><sup id="fnref:p165-3"><a class="footnote-ref" href="#fn:p165-3">3</a></sup><sup id="fnref:p165-4"><a class="footnote-ref" href="#fn:p165-4">4</a></sup><sup id="fnref:p165-5"><a class="footnote-ref" href="#fn:p165-5">5</a></sup> If he finds no such difficulty he allows what was asked, and accepts him (as a candidate for orders). Having accepted him, the teacher leaves him at leisure ten days or a month, and then imparts to him the five precepts 1.</p>
+<p>The man who hitherto was not a member of the seven Assemblies (i.e. seven Parishads)2 is now called an Upâsaka; this is his first step into the Law of the Buddha. Then the teacher, having arranged a Pata (or a simple cloak), a Sańkakshikâ, a Nivâsana, a bowl, and a filter (for the candidate), addresses himself to the Sangha, and relates that the candidate has a desire to become a priest (homeless). When the Sangha has admitted him, the teacher on his behalf asks the hat{A}k aryas (to conduct the ceremony). Then the candidate, in a private place, has his hair and beard shaved by a barber (lit. a man who shaves the head), and takes a bath, cold or warm according to the season. The teacher through some means or other examines him as to whether he is not a eunuch, &amp;c., and then puts the Nivâsana (i.e. under-garment) on the candidate. Then the upper cloak is given him, which he receives, touching it with his head. After putting on his priestly cloak, he receives the bowl. He is now called a homeless priest (i. e. Pravragita). Next, in the presence of the teacher (Upâdhyâya), the hat{A}kârya imparts to him the ten precepts (i. e. ten Sikshâpadas), either by reciting or by reading them. After the priest has been instructed in these precepts, he is called Sramanera.</p>
+<p>(Note by I-tsing): Sramanera is to be interpreted 'one who seeks for rest,' meaning 'one who wishes to enter Nirvâna, the complete rest.' The former transliteration was 'Sha-mi,' which is too short and wrong in pronunciation, and this name was interpreted as 'resting in compassion,' which has no authority, though the meaning may have.<sup id="fnref:p166-1"><a class="footnote-ref" href="#fn:p166-1">6</a></sup><sup id="fnref:p166-2"><a class="footnote-ref" href="#fn:p166-2">7</a></sup></p>
+<p>The dignity, the ceremonies, the attitude and method and the rites of asking instruction and announcing one's intention are the same for those who proceed to receive full ordination 1 (as well as those who desire the ordination as Sramanera). But in case of a Sramanera a transgression of the twelve particulars set forth in the Vinaya texts does not involve guilt; for a Sikshamânâ (fem.), however, there are some modifications of the rule. Now what are the twelve particulars?</p>
+<p>1. One must distinguish (between legal and illegal) robes (Nissaggiyâ</p>
+<p>1 - 10).</p>
+<p>2. One must not sleep without garments.</p>
+<p>3. One must not touch fire2 (probably Pâkittiyâ 56).</p>
+<p>4. One must not eat too much food (Pâkittiva 35, 36, and 34).</p>
+<p>5. One must not injure any living things (Pâkittiyâ 61).</p>
+<p>6. One must not throw filth upon the green grass (Pâkittiyâ 11 and 20).</p>
+<p>7. One must not recklessly climb up a high tree (unless in emergency).</p>
+<p>8. One must not touch jewels (Pâkittiyâ 84; Nissaggiyâ 18 and 19).</p>
+<p>9. One must not eat food left from a meal (Pâkittiyâ 38).</p>
+<p>10. One must not dig the ground (Pâkittiyâ 9).</p>
+<p>11. One must not refuse offered food.</p>
+<p>12. One must not injure growing sprouts.</p>
+<p>The two lower classes of members (i. e. Sramaneras and Sramanerîs) need not conform to the twelve, but the Sikshamânâs (fem.) incur guilt if they fail to keep the last five particulars (8-12 above). These three lower members also have to observe the summer-retreat (i.e. Varsha).</p>
+<p>The six important rules and six minor rules (for women) are given elsewhere3. If they are not guilty of breach of any rules they can be<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">8</a></sup><sup id="fnref:p167-2"><a class="footnote-ref" href="#fn:p167-2">9</a></sup><sup id="fnref:p167-3"><a class="footnote-ref" href="#fn:p167-3">10</a></sup> considered as 'acting in accordance with the laws;' in this case they may properly be included among the five assemblies (i. e. Parishads) and partake of the benefits conferred. It is wrong for a teacher not to impart the ten precepts to one who has become a priest (lit. 'left home'), and not to communicate the complete precepts (Mahâsîla, s.v. Sila, Childers) out of fear that one should transgress them. For in such a case the novice falsely bears the name (of Sramanera which means) 'seeking rest,' and vainly embraces the appellation (of Pravragita, i.e. one) 'who has gone forth from his home.' It is a great loss to one, though some may think that there is some benefit in being a priest even under such conditions. It is said in a Sûtra1: 'He who is counted among the number of priests without receiving the ten precepts has a seat only temporarily open for him. How can he hold the seat and make it permanent (lit. long-period)?'</p>
+<p>In China the admission to the priesthood is by public registration. After having shaved one's hair, one takes refuge for a time with a teacher; the latter never holds himself responsible for imparting to one a single prohibitive rule, nor does the pupil himself ask to be instructed in the ten moral precepts.</p>
+<p>Before he proceeds to full ordination, he is doing wrong in that he acts according to his own wish. On the day on which he receives full ordination he is ordered to go into the Bodhimandala without any<sup id="fnref:p168-1"><a class="footnote-ref" href="#fn:p168-1">11</a></sup> previous knowledge of the proceedings laid down in the Vinaya.</p>
+<p>How can he conduct himself becomingly at the time of the ceremony? This is not the way to maintain the laws. Such a man is utterly unfit to be made a resident priest. What wonder then if he become an overburdened debtor, notwithstanding his receiving gifts from others. He ought, in accordance with the teaching, to save others as well as himself. Those who go through public registration should previously ask a teacher about it. The teacher must inquire into the difficulties (that prevent registration)1, and if the candidates be free and fit (lit. pure and clean) the teacher should communicate to them the five precepts. Having seen the candidate's head shaved he should invest him with the Pata (i.e. simple cloak), and at the same time communicate to him the ten precepts.</p>
+<p>When the novice has become acquainted with all the religious rites and reached the required age2, if he be desirous of receiving full ordination, the teacher, having seen his pupil's wish and resolve to keep the precepts, arranges for him the six Requisites (p. 54 above), and asks nine other persons3 (to take part in the ceremony). The ceremony may be held on a small terrace or within a large enclosure or within a natural boundary. In the area, mats belonging to the Sangha may be used, or each individual may use his own. Incense and flowers are prepared in an expensive way. Then the candidate is taught to pay respect three times to each priest present, or sometimes to touch the feet of every priest approaching his person. These two are the ceremonies of salutation according to the teaching of the Buddha. After this ceremony, he is instructed to seek to learn the (great) precepts (Mahâsîla). That done three times, the Upâdhyâya invests him before the assembly with the garments and the bowl.</p>
+<p>Then the candidate has to carry the bowl around and show it successively to every one of the priests there assembled. If it be a proper one, all the assembled priests say: 'A good bowl;' if they do not say this, they incur the fault of transgressing the Law. After this, the bowl is to be accepted by the candidate according to the Law. Then the Âkârya who conducts the ceremony (Karma) imparts to him the great<sup id="fnref:p169-1"><a class="footnote-ref" href="#fn:p169-1">12</a></sup><sup id="fnref:p169-2"><a class="footnote-ref" href="#fn:p169-2">13</a></sup><sup id="fnref:p169-3"><a class="footnote-ref" href="#fn:p169-3">14</a></sup> precepts (Mahâsîla) either by reading the text which is held up before him or by muttering them; for both are allowed by the Buddha. One who has received the precepts is called an Upasampanna1 (i.e. one who has received the Upasampadâ ordination).</p>
+<p>(Note by I-tsing): Upasampanna; upa means 'near' and sampanna 'full' or 'complete,' signifying Nirvâna. In receiving the complete precepts a person is nearer to Nirvâna. This idea was vaguely expressed by the older interpretation, Yü-tsö (且. 足 'complete').</p>
+<p>As soon as the ceremony is over, one should quickly measure the shadow of the sun (in order to determine the date of ordination)2 and also write down the name of the season (there are five).</p>
+<p>The following is the way of measuring the shadow. Take a piece of wood about a cubit (one hasta) long, like a slender chop-stick, bending it at a point four finger-breadths from the end3, in the shape of a carpenter's square (L), make the shorter end of it point upwards without allowing the other (longer) part to be separated from the perpendicular part of the stick. At noon, when one lays the longer part of the stick along the ground, the shadow of the perpendicular part of it falls on the horizontal part of the stick. One measures the falling shadow with four fingers. If the shadow extends just as long as four finger-breadths, the measure is called one Purusha (or Paurusha)4, and thus the measurement of time goes on by the names of so many Purushas or sometimes one Purusha and a finger-breadth or half a finger-breadth, or simply one finger-breadth and so on (when not measuring quite so much as one Purusha). In this way (the differences of time) are to be measured and considered by adding and reducing of fingers.</p>
+<p>(Note by I-tsing): Purusha4 is 'man;' the reason why the shadow</p>
+<p>1 See Childers, s.v.</p>
+<p>2 See also Mahâvagga I, 77.</p>
+<p>3 'Finger-breadth' is in Sanskrit 'angula;' twelve angulas = one vitasti (a span, Chinese — 操手), the 'finger-breadth,' must not be confused with<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">15</a></sup> that measures four finger-breadths is called 'one man' (Eka-purusha) is that, when the shadow of the perpendicular stick which itself measures four finger-breadths is also four finger-breadths in length on the horizontal stick, a man's shadow falling on the ground is the same length as the real height of that man. When the shadow of the perpendicular stick is eight finger-breadths in length on the horizontal stick, the man's shadow on the ground is just double the person's height. It is so with a man of medium size; it is not necessarily so with all persons1. Other measurements are also made by this method.</p>
+<p>It must be mentioned (that the ordination has taken place) before the meal or after it. When the weather is cloudy, or at night, one must measure the time in a suitable way.</p>
+<p>According to the way adopted in China, one calculates the length of the shadow of the sun with a measure which points upwards, or one uses (an instrument) on which the divisions of the twelve hours are marked. What are the five seasons? It is difficult to know, unless through direct instruction, the division of the months, as it differs in different countries. In India the first is called the winter season, in which there are four months, i.e. from the 16th of the 9th moon to the 15th of the 1st moon. The second is the spring season, in which there are also four months, i.e. from the 16th of the 1st moon to the 15th of the 5th moon. The third is the rainy season, in which there is only one month, i.e. from the 16th of the 5th moon to the 15th of the 6th moon. The one-third vitasti (span)=one-sixth hasta), and thus we must take Purusha or Paurusha, if used technically, to mean four finger-breadths. Does Saptapaurusha in Sukhâvatîvyûha, Sanskrit text, § 21, p. 43, also mean twenty-eight angulas being technically used? Or seven fathoms, as Prof. Max Müller translates? The Chinese translation by Bodhiruki has 'seven feet' for Sapta-paurusha. The fallen flowers are seven fathoms deep, and when one walks on them, they sink down only four inches (angula). The great difference between seven fathoms and four inches makes us think that in Buddhism, or at any rate in a Buddhist school, Paurusha has been used technically for four angulas as I-tsing tells us. See the Land of Bliss, p. 43, S. B. E., vol. xlix.</p>
+<p>A detail of this measure is given in Mûlasarvâstivâdaikasatakarman, book i.<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">16</a></sup> fourth is the last season so called, which is only one day and night, i.e. the day and night of the 16th of the 6th moon. The fifth is the long season, i.e. from the 17th of the 6th moon to the 15th of the 9th moon.</p>
+<p>This is, however, the division of the year in the Vinaya only, as ordained by the Buddha. In this system of division there is evidently a deep meaning.</p>
+<p>According to the usages in different districts there are three seasons 1, or four2 or six seasons3, which are mentioned elsewhere4. All the priests in India and in the islands of the Southern Sea, when they meet one another for the first time, ask : 'Venerable Sir, how many summer-retreats (Varshas) have you passed?' He who has been questioned replies : 'So many.' If they have passed the same number of summer-retreats, one inquires in which season the other was ordained. If it happens to be in the same season as the other, the interlocutor further questions how many days there were left in that season. If the number of the days is still the same, the one asks whether the other was ordained before the meal or after it, on that day. If both were ordained in the same forenoon, then one inquires the length of the shadow; and if this differs, the seniority of the two is determined. But if the shadow be the same, then there is no difference between them. In this case the order of seats is determined by the earliest arrival, or the managing priest (i. e. Karmadâna) suffers them to decide the matter themselves. Those who go to India must ask5 these points. This is somewhat different from the custom in China, where the priests simply mention the date of 1 The ordinary division of seasons is into three seasons: Winter, Spring, and Summer. Kâsyapa gives the corresponding months in China as follows:<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">17</a></sup><sup id="fnref:p172-2"><a class="footnote-ref" href="#fn:p172-2">18</a></sup><sup id="fnref:p172-3"><a class="footnote-ref" href="#fn:p172-3">19</a></sup><sup id="fnref:p172-4"><a class="footnote-ref" href="#fn:p172-4">20</a></sup></p>
+<p>103 ordination. But in the Nâlanda monastery the priests often receive the Upasampadâ1 ordination (i.e. full ordination) in the early morning, on the first day of the 'long season' (17th of the 6th moon, see above), when the day has just begun to dawn. They mean to claim seniority among those who are ordained in the same summer. This is the early dawn of the 17th day of the 6th moon of China; (they do so because, otherwise), they cannot get the second summer-retreat2.</p>
+<p>(Note by I-tsing): This division is in accordance with the summer-retreat of India. If we follow the old practice of China, the second summer-retreat would be on the 17th of the 5th moon.</p>
+<p>If one receive the ordination when the night of the 16th day of the 6th moon (i.e. a day before the second summer-retreat begins) is about to end, one would be the junior of all ordained in the same summer. (When one is ordained at the dawn of the 17th of the 6th moon, i.e. the commencement of the second varsha), the candidate obtains the second summer-retreat as well, and he therefore need not make gifts to others after the ordination, except to his teachers, to whom something either trifling or extravagant may be given. Some such thing as a girdle or a filter should be brought and offered to the teachers who are present in the place of the ordination (and take part in it), in order to show sincere gratitude (lit. unerring mind, i.e. Amogha). Then the Upâdhyâya giving out the contents of the Prâtimoksha3 teaches the candidate the character of the offences and how to recite the precepts.</p>
+<p>These having been learnt, the candidate begins to read the larger Vinaya-pitaka; he reads it day after day, and is examined every morning, for if he does not keep to it constantly he will lose intellectual<sup id="fnref:p173-1"><a class="footnote-ref" href="#fn:p173-1">21</a></sup><sup id="fnref:p173-2"><a class="footnote-ref" href="#fn:p173-2">22</a></sup><sup id="fnref:p173-3"><a class="footnote-ref" href="#fn:p173-3">23</a></sup> power. When he has read the Vinaya-pitaka, he begins to learn the Sûtras and Sâstras. Such is the way in which a teacher instructs in India. Although it is a long period since the days of the Sage, yet such a custom still exists unimpaired. These two teachers (i. e. Upâdhyâya and Karmâkârya)1 are likened to parents. Can it be right for a man who has taken unusual pains to be ordained to pay no more attention to the precepts when he has been ordained?</p>
+<p>It is surely a pity that such a beginning should have no satisfactory end. There are some who after having desired to be ordained, when they first met their teachers, have never after ordination approached their teachers again ; they neither read the book on precepts nor open the Vinava texts: such men have been vainly admitted into the religious ranks, and will be a loss to themselves and to others also. Persons of this kind cause destruction to the Law.</p>
+<p>The following are the grades (lit. Rules of Practice) of Indian priests. After the Upasampadâ ordination, the priest is called Cha-gâ-ra (i.e. Dahara), which is translated by 'small teacher,' and those who have completely passed ten summer-retreats2 are called Sthavira (elders), which is translated by 'settled position,' for a Sthavira can live by himself without living under a teacher's care. He can also become an Upâdhyâya.</p>
+<p>In letters or any communication one puts down Sramanera N. N., Dahara (small) Bhikshu N. N., or Sthavira Bhikshu N. N.; but if one be learned both in the sacred and secular literatures and famed as virtuous, one should call oneself a Bahusruta N. N. One must not call oneself a Sangha N. N. (as they do in China), for Sangha is the name of the whole assembly of priests. How then can one individual call himself a Sangha, which contains four classes of men (priests)? In India there is no such custom as calling oneself a Sangha (as in China).</p>
+<p>Any one who becomes an Upâdhyâya must be a Sthavira, and must have passed the full ten summer-retreats. The age of a Karmhat{a}khat{a}rya and private instructor, and of other teachers who are witnesses, is not<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">24</a></sup><sup id="fnref:p174-2"><a class="footnote-ref" href="#fn:p174-2">25</a></sup> limited 1; they must be fully acquainted with the Vinaya, being themselves pure; and must be either in the full or in the half number2. It is said in the Vinaya: 'Those are guilty of defiling others who call a man Upâdhyâya who is not really an Upâdhyâya, or Âkârya who is not an Âkârya, or vice versa, and those also who being themselves Upâdhyâyas refuse to be called so.'</p>
+<p>When a man has asked one, saying: 'What is your Upådhyâya's name?' or 'Whose pupil are you?' and also when one has oneself thought it proper to tell the name of one's Upâdhyâya as required by circumstances, one should say: 'Under the present circumstances I tell you the name of my Upâdhyâya; he is N. N. by name.' One should not wonder that the (pronoun) 'I' is used here3, for the expression of 'I' is not a haughty word in India and in the islands of the Southern Sea. Even to call others 'you' is not disrespectful language.</p>
+<p>It is simply meant to distinguish one from another, and these words never convey an idea of haughtiness, quite unlike the custom of China, which considers the use of 'I' and 'you' rude and unconventional. If one still dislikes the use of 'I,' one may use 'now' instead of 'I4.' These points are in conformity with the teaching of the Buddha, and must be practised by the priests. Do not join the train of people who are blind to black and white (i. e. wrong and right).</p>
+<p>Those white-robed (laymen) who come to the residence of a priest, and read chiefly Buddhist scriptures with the intention that they may one day become tonsured and black-robed, are called 'children' (Mânava).</p>
+<p>1 The text has 無定年幾事, but 幾 cannot very well be construed here. I should amend the reading by placing 歲 instead of that character; these two are very much alike when written in a running hand.<sup id="fnref:p175-1"><a class="footnote-ref" href="#fn:p175-1">26</a></sup><sup id="fnref:p175-2"><a class="footnote-ref" href="#fn:p175-2">27</a></sup><sup id="fnref:p175-3"><a class="footnote-ref" href="#fn:p175-3">28</a></sup> Those who (coming to a priest) want to learn secular literature only, without having any intention of quitting the world, are called 'students' (Brahmakârin). These two groups of persons (though residing in a monastery) have to subsist at their own expense.</p>
+<p>(Note by I-tsing): In the monasteries of India there are many 'students' who are entrusted to the Bhikshus and instructed by them in secular literature.</p>
+<p>On one hand the 'students' serve under the priests as pages, on the other the instruction will lead to pious aspirations. It is therefore very good to keep them, inasmuch as both sides are benefitted in this way. It is worth one bowl of gifts gained by the Dhûta, without any trouble. Even if their service only be counted as gain, they are rather useful; let them bring the tooth-woods or serve at the meals, and it is sufficient to supply the present need. It is not a bad way in any case.</p>
+<p>These 'students' must not be fed from the permanent property of the Sangha, for this is prohibited in the teaching of the Buddha; but if they have done some laborious work for the Sangha, they are to be fed by the monastery according to their merit.</p>
+<p>Food made for ordinary purposes or presented by the giver to be used by the 'students' can be given to them without wrong-doing.</p>
+<p>The Shadow of the Buddha has faded away from the Dragon River, and the Light of his splendour has disappeared from the Vulture Peak; how many Arhats have we who could hand down the Sacred Law?</p>
+<p>Thus it is said in a Sâstra: 'When the Great Lion closed his eyes, all the witnesses also passed away one after another. The world became ever more defiled by passion. One should be on one's own guard without overstepping (the moral discipline).'</p>
+<p>All the virtuous should join in protecting the Law. But if you, being remiss and idle, let human inclination work, what would you do with the men and Devas whose guidance is in your charge?</p>
+<p>It is said in the Vinaya: 'As long as there is a Karmâkârya (the holder of Rules) my Law will not be destroyed. If there be no one who holds and supports the Karma (Rules) my Law will come to an end.' It is also said : 'While my precepts exist, I live.' These are not empty sayings, but have a deep meaning, and therefore should be duly respected. Again I express the same in verse:</p>
+<p><em>Scan pages 165–176 of the <a href="https://archive.org/details/recordofbuddhist00ichi">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p165-1">
+<p>He means to say that the influence of the Law is yet small.&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-2">
+<p>I. e. the Three Jewels.&#160;<a class="footnote-backref" href="#fnref:p165-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-3">
+<p>I. e. going, staying, sitting, and lying.&#160;<a class="footnote-backref" href="#fnref:p165-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-4">
+<p>I. e. the Mûlasarvâstivâdanikâyaïkasatakarman, Nanjio's Catal., No. 1131.&#160;<a class="footnote-backref" href="#fnref:p165-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-5">
+<p>Chinese 略指方隅; lit. 'briefly point out squares and angles.'&#160;<a class="footnote-backref" href="#fnref:p165-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-1">
+<p>The text has 學 constant is in the interval of the interval is in the interval of the interval of the interval of the interval of the interval of the interval of the interval of the interval of the interval of the inte Sikshâpadam, i. e. sentence of moral training, precept. Padam, meaning either 'place' or 'sentence,' was here translated by 'place.' The five and ten Sikshâpadas are identical with the five and ten Sîlas respectively; the five being the well-known fundamental precepts or commands of the Buddha, i. e. 'Do not kill, steal, tell a lie, commit adultery, nor drink any intoxicating liquor.' Childers, Sikkhâ, s.v., and Sîlam.&#160;<a class="footnote-backref" href="#fnref:p166-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-2">
+<p>See p. 86, note 2, above.&#160;<a class="footnote-backref" href="#fnref:p166-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>I.e. Upasampadâ; Prof. Rhys Davids prefers 'initiation' to 'ordination' as the translation of Upasampadâ, p. 377, Milinda II, S. B. E., vol. xxxvi; for the ceremony of leaving home (Pabbaggâ) to become a Sramanera, and the full ordination (Upasampadâ) to become a Bhikshu, see Childers, s.v., and Mahâvagga I, 28-76.&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-2">
+<p>According to Kâsyapa, this is burning fire in an open ground.&#160;<a class="footnote-backref" href="#fnref:p167-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-3">
+<p>The Vinaya-sangraha, chap. xii (Nanjio's Catal., No. 1127), gives the six rules and six minor rules for the female members.</p>
+<p>a. The six important rules :----</p>
+<p>I. A female must not travel alone. 2. A female must not cross a river alone. touch the body of a man. have the same lodging with a man. act as a matchmaker. conceal a grave offence committed by a nun. b. The six minor rules:- I. A female must not take gold or silver which does not belong to her. shave the hair in any place but the head. dig up an uncultivated ground. wilfully cut growing grass or a tree. eat food which is not offered. eat food which has once been touched.&#160;<a class="footnote-backref" href="#fnref:p167-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p168-1">
+<p>The Mahâparinirvâna-sûtra is meant here (Nanjio's Catal., No. 113, not 114, see vol. vi, fol. 13b of the older edition).&#160;<a class="footnote-backref" href="#fnref:p168-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-1">
+<p>These are the Disqualifications for receiving the ordination, Mahâvagga I, 76.&#160;<a class="footnote-backref" href="#fnref:p169-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-2">
+<p>Twenty years of age, according to Kâsyapa ; Mahâvagga I, 49, 5.&#160;<a class="footnote-backref" href="#fnref:p169-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-3">
+<p>There should be ten teachers altogether, according to Kâsyapa. 'finger-joint' (Anguliparvan), which is also a measure. For instance, see 'Katurangulam,' Sukhâvatîvyûha, Sanskrit text, [Skt.] 21, p. 43. See above, p. 28, note.&#160;<a class="footnote-backref" href="#fnref:p169-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-1">
+<p>Purusha, as a measure, generally means the length of a man with his arms and fingers extended, and our nearest corresponding measure would be 'a fathom.' But, according to I-tsing, it seems to mean four angulas (four finger-breadths=&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>I-tsing seems to be wrong. It must be the same with any one. Winter, 15th of the 8th moon to 15th of the 12th moon; Spring, 16th of the 12th to 15th of the 4th moon; Summer, 16th of the 4th to 15th of the 8th moon.&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>The four seasons are given in Hiuen Thsang, Julien, Mémoires, liv. ii, p. 63.&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-2">
+<p>The six seasons are also given by Hiuen Thsang, Julien, Mémoires, liv. ii, p. 62. These are Sisirah (thaw, 1), Vasantah (spring, 2), Grîshmah (summer, 3), Varshâh (rain, 4), Sarat (harvest, 5), Hemantah (winter, 6). See Prof. Max Müller, Rig-veda (2nd edition), vol. iv, p. xxxv. See my note at the end.&#160;<a class="footnote-backref" href="#fnref:p172-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-3">
+<p>By 'elsewhere' he perhaps meant Hiuen Thsang, Si-yu-ki, at any rate Kâsyapa supposes so.&#160;<a class="footnote-backref" href="#fnref:p172-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-4">
+<p>J. has 閉, i. e. 'must get accustomed to these points.'&#160;<a class="footnote-backref" href="#fnref:p172-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-1">
+<p>See Childers, s.v.; Oldenberg, Buddha, p. 347 seq.&#160;<a class="footnote-backref" href="#fnref:p173-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-2">
+<p>Two summer-retreats are held in one year; the first begins on the 1st day of the dark half of the 5th moon, and ends in the middle of the 8th moon; and the second begins on the 1st day of the dark half of the 6th moon, and ends in the middle of the 9th moon (see chap. xiv). If one receive the ordination on the 17th of the 6th moon, i.e. the beginning of the second summer, one can claim the residence of the second summer-retreat as well as the first. Choosing the early dawn also means getting an earlier ordination.&#160;<a class="footnote-backref" href="#fnref:p173-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-3">
+<p>See the Vinaya text, part i, S. B. E., vol. xiii.&#160;<a class="footnote-backref" href="#fnref:p173-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-1">
+<p>For these two teachers, see Mahâvagga I, 32, 1, note, pp. 178-9, S. B. E., vol. xiii.&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-2">
+<p>The number of years for Sthavira given here confirms the statement of Childers, s. v. 'there' (also Hardy's E. Mon. 11, and Burnouf's Intr. Bud. 288).&#160;<a class="footnote-backref" href="#fnref:p174-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-1">
+<p>The text has 中邊數滿; lit. 'full in the medium or the extreme number.' Kâsyapa says that 中 數 滿 is ten in number, and 邊 滿 數 is five in number, but why they are called the 'medium' and 'extreme' we do not know.&#160;<a class="footnote-backref" href="#fnref:p175-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-2">
+<p>The reader is reminded that in Chinese, courteous language does not like the use of a pronoun of the first person, but use is made of secondary nouns, such as 'servant,' 'slave,' or one's real name.&#160;<a class="footnote-backref" href="#fnref:p175-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-3">
+<p>This substitute is admissible in Chinese, though it is very strange in English.&#160;<a class="footnote-backref" href="#fnref:p175-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="concerning-evacuation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 15. Concerning Evacuation">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+15. Concerning Evacuation
+</div>
+</div>
+</a>
+<a href="bathing-at-proper-times.html" class="md-footer__link md-footer__link--next" aria-label="Next: 17. Bathing at Proper Times">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+17. Bathing at Proper Times
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

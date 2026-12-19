@@ -1,0 +1,878 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://granthas.github.io/rare-dharma-2/rare-dharma-2/lib-recordofbuddhist00ichi-text/additional-notes.html">
+<link rel="prev" href="names-of-the-books-which-are-referred-to-in-i-tsing-s-works.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2216e468e8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Additional Notes - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#additional-notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Additional Notes
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Record of the Buddhist Religion as Practised in India and the Malay Archipelago (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhist-practices-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Buddhist Practices in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+Abbreviations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letter-from-the-right-honourable-professor-f-max-muller.html" class="md-nav__link">
+<span class="md-ellipsis">
+Letter from the Right Honourable Professor F. Max Müller
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+General Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhist-schools.html" class="md-nav__link">
+<span class="md-ellipsis">
+Buddhist Schools
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-and-travels-of-i-tsing.html" class="md-nav__link">
+<span class="md-ellipsis">
+Life and Travels of I-Tsing
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-geographical-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+Notes on Geographical Names
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="date-of-i-tsing-s-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+Date of I-Tsing's Work
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tables-of-literary-men.html" class="md-nav__link">
+<span class="md-ellipsis">
+Tables of Literary Men
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-text.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Text
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-record-of-buddhist-practices-sent-home-from-the-southern.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. A Record of Buddhist Practices Sent Home from the Southern Sea
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="behaviour-towards-the-honoured.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Behaviour Towards the Honoured
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sitting-on-a-small-chair-at-dinner.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Sitting on a Small Chair at Dinner
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="distinction-between-pure-and-impure-food.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Distinction between Pure and Impure Food
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="two-jugs-for-keeping-water.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Two Jugs for Keeping Water
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="morning-inspection-of-water-as-to-insects.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Morning Inspection of Water as to Insects
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="use-of-tooth-woods.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Use of Tooth-Woods
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-about-the-upavasatha-day.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Rules about the Upavasatha-Day
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="necessary-food-and-clothing.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Necessary Food and Clothing
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mode-of-wearing-garments.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Mode of Wearing Garments
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-concerning-nun-s-dress-and-funeral.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Rules Concerning Nun's Dress and Funeral
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="consecrated-grounds.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Consecrated Grounds
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-summer-retreat-of-the-five-parishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Summer-Retreat of the Five Parishads
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="concerning-the-pravarana-day.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Concerning the Pravârana-Day
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="concerning-evacuation.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Concerning Evacuation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-of-ordination.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Rules of Ordination
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bathing-at-proper-times.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Bathing at Proper Times
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-of-sleeping-and-resting.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Rules of Sleeping and Resting
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="worship-not-mutually-dependent.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Worship Not Mutually Dependent
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="behaviour-between-teacher-and-pupil.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Behaviour between Teacher and Pupil
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conduct-towards-strangers-or-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Conduct towards Strangers or Friends
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-symptoms-of-bodily-illness.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. On Symptoms of Bodily Illness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-on-giving-medicine.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Rules on Giving Medicine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hurtful-medical-treatment.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Hurtful Medical Treatment
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-turning-to-the-right-in-worship.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. On Turning to the Right in Worship
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-of-decorum.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Rules of Decorum
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ceremony-of-chanting.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. The Ceremony of Chanting
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-method-of-learning-in-the-west.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Method of Learning in the West
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rule-as-to-hair.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. The Rule as to Hair
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arrangement-of-affairs-after-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Arrangement of Affairs after Death
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="use-of-common-property-of-the-sangha.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Use of Common Property of the Sangha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-burning-of-the-body-is-unlawful.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. The Burning of the Body is Unlawful
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bystanders-become-guilty.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. The Bystanders Become Guilty
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="such-actions-are-unprecedented.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Such Actions are Unprecedented
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="names-of-the-books-which-are-referred-to-in-i-tsing-s-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+Names of the Books which are Referred to in I-Tsing's Works, but not found in the India Office Collection
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Additional Notes
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="additional-notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Additional Notes
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#additional-notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+Additional Notes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#additional-notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+Additional Notes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="additional-notes">Additional Notes<a class="headerlink" href="#additional-notes" title="Permanent link">&para;</a></h1>
+<h2 id="additional-notes_1">Additional Notes<a class="headerlink" href="#additional-notes_1" title="Permanent link">&para;</a></h2>
+<p>To the Map. Transfer Lâta to the Gulf of Cambay, according to the note to p. 9 below. Page 2, note 2. Lieh-tze says in his work, bk. i, p. 4 a, ' The pure and light air rose and became heaven, while the turpid and heavy (air) descended and became earth.' Compare Faber's Licius, p. 4. P. 2, n. 5. The Sankhya Philosophy is dualism (Prakriti and Purusha). 'One'</p>
+<p>may be a misprint for 'two,' though all the existing texts read 'one' here. P. 3, n. 3. For the eighteen Buddha-dharma, see Hardy's Manual of Buddhism, p. 381. P. 6, n. 1. The Sûtra of the Buddha's Last Instruction can only be the Mahâparinirvâna-sûtra. In the Pâli text, VI, 5, we read : 'It may be, O Bhikshus, that there may be doubt or misgiving in the mind of some Bhikshu as to the</p>
+<p>Buddha or the Truth or the Sangha or the Path or the Way (Buddhe vâ</p>
+<p>Dhamme vâ Sanghe vâ Magge va Patipadâya vâ). Inquire, Bhikshus, freely,</p>
+<p>&amp;c.' The Buddha repeated this three times, but all were silent. Thereupon</p>
+<p>Ânanda (not Aniruddha as in Chinese) said : 'Verily I believe that in the whole assembly no one has any doubt as to the Buddha, &amp;c.' See S. B. E., vol. xi, p. 113. I-tsing mentions two recensions of this Sûtra, belonging to the Mahâyâna and Hînayâna. The latter being in Java was probably the</p>
+<p>He saw the Mahâyâna text and examined it, but only obtained</p>
+<p>Pâli text.</p>
+<p>a copy of one chapter of it. Chavannes, Memoirs, p. 61. P. 9, n. 1. Lâta is mentioned in the Brihat-samhitâ LXIX, 11, together with Sindhu,</p>
+<p>Surâsh/ra (Surat), Bharoach, and Mâlva (J. R. A. S., vol. vii, p. 94). I-tsing says that it is in W. India, and mentions it often with Sindhu. A Chinese,</p>
+<p>Hiuen-chao, in going to Lâta, passed Va-ka-la (supposed to be Valkh), Kapisa, and Sindhu, and then reached there (Chavannes, pp. 23-26). Prof. Bühler informs me that Lâta is Central Gujerat, the district between the Mahî and Kîm rivers, and its chief city is Broach (Bharukakkha). P. 14, n. 1. The Sudarsana-vibhâshâ Vinaya, a commentary to the Vinaya, was a bare translation of Buddhaghosa's Samantapâsâdikâ from the southern</p>
+<p>Buddhist books. The introductory portion agrees with the Pâli text, indeed, word for word, verses in Pâli being also represented in verse in Chinese.</p>
+<p>It, of course, contains some verses of the Dîpavamsa, which are quoted by</p>
+<p>Buddhaghosa. I am trying to translate the historical portion of this work.</p>
+<p>It is interesting to see that a work of Buddhaghosa, who went to Ceylon</p>
+<p>A. D. 430, and thence to Burma A. D. 450, was translated into Chinese A. D. 489, and that the name of the author should never have been known in China. P. 22, n. 2. Pu-ra, in full Pu-ra-bha-da-ra (the original uncertain). 'The shoes are those in which cotton or some things of that kind are added to leather and stitched together; the middle part is higher (than the other)' (the</p>
+<p>Sudarsana-vibhâshâ, vol. xvii, p. 13 a). They seem to be something like ' shoes with thick lining' (Mahâvagga V, 13, 13); 'I allow the use of the Ganamganûpâhanam' (Upânah). P. 27, l. 25. The 'touched' water jar seems to represent the Pâli Âkamana-kumbhî, a 'water-pot used for rinsing purposes,' Mahâvagga I, 25, 19. P. 29, n. 4. Kalandaka or Kalantaka is no doubt 'squirrel,' but not a bird. The</p>
+<p>Chinese translation of Samantapâsâdikâ, commenting on this word in the</p>
+<p>Suttavibhanga, Pârâg. I, 5, 1, 'Vesâliyâ avidûre Kalandaka-gâmo nâma hoti,'</p>
+<p>names it a 'forest-rat.' Compare Rhys Davids, Mahâparin.-sutta III, 57</p>
+<p>(p. 56); Burnouf, Introd., 456. The story is differently told in Hiuen Thsang,</p>
+<p>Mémoires, liv. ix, p. 29. P. 54, n. 2. The Thirteen Necessaries :-</p>
+<p>MAHÂVAGGA VIII, 20, 2. MAHÂVYUTPATTI, 272.</p>
+<p>I-TSING. 1. Sanghâtî</p>
+<p>1. Sangâtî</p>
+<p>Tikîvara</p>
+<p>2. Uttarâsanga 2. Uttarâsanga 3. Antarvâsa</p>
+<p>3. Antaravâsaka</p>
+<p>Sańkakkhika 1. 4. Sańkakshikâ</p>
+<p>(Kûllav. X, 17, 2, and</p>
+<p>Bhikkhunîpâkit. 96.) 5. Pratisańkakshikâ 6. Nivâsana</p>
+<p>Nivâsana.</p>
+<p>(Mahâvag. I, 25, 9,</p>
+<p>Patinivâsana2. 7. Pratinivâsana</p>
+<p>(Mahâvag. I, 25, 9;</p>
+<p>Kûllav. VIII, 11, 3.) 8. Kesapratigrahana</p>
+<p>Udakasâtika. 9. Snâtrasâtaka</p>
+<p>Deest</p>
+<p>(Mahâvag.VIII, 15, 7.)</p>
+<p>5. Nisîdana 10. Nishîdana</p>
+<p>7. Kandupatikkhâdî 3 11. Kandupratikkhadana</p>
+<p>The old Comment.: Sankakkhikan nâma adhakkhakam<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">1</a></sup><sup id="fnref:p288-2"><a class="footnote-ref" href="#fn:p288-2">2</a></sup><sup id="fnref:p288-3"><a class="footnote-ref" href="#fn:p288-3">3</a></sup></p>
+<p>MAHÂVAGGA VIII, 20, 2.</p>
+<p>I-TSING. MAHÂVYUTPATTI, 272.</p>
+<p>4. Vassikasâtika 1 12. Varshasâtîkîvara</p>
+<p>Deest</p>
+<p>9. Parikkhâra-kolaka2</p>
+<p>13. Bheshaga-parish- 13. Parishkârakîvara kâra-kîvara</p>
+<p>9. Kâya-proñkhana</p>
+<p>10. Mukha-proñkhana</p>
+<p>8. Mukhapuñkhanakolaka</p>
+<p>6. Pakkattharana 3 P. 71, n. 4. Compare the words of Mahâkâsyapa in Buddhaghosa's Samantapåsâdikâ (p. 283): 'Yâva dhammavinayo titthati tâva anatîtasatthukam eva pâvakanam hoti, vuttam h' etam Bhagavatâ: yo vo mayâ Ânanda dhammo ka vinayo ka desito paññatto so vo mam' Akkayena satthâ 'ti.' P. 85, n. I. As the Karttika month begins in the middle of the Chinese eighth month, which is generally the day of autumnal equinox, we can compare the months as follows :----</p>
+<p>SIX SEASONS4. FIVE SEASONS</p>
+<p>INDIAN.</p>
+<p>CHINESE</p>
+<p>Mårgasîrshak&lt;br/&gt;PaushakNov.-Jan.Sisirak (Thaw).Måghak&lt;br/&gt;PhålgunakJan.-MarchVasantak (Spring).Kaitrak&lt;br/&gt;Vaisâkhak&lt;br/&gt;Sråvanak&lt;br/ (in the Vinaya) 5. (from 16th till 15th day).</p>
+<p>9-10 months</p>
+<p>10-11 Winter</p>
+<p>11-12</p>
+<p>(12-1</p>
+<p>&lt;math display="block"&gt;
+begin{cases}
+1-2 2-3 3-4 4-5
+end{cases} Spring Rainy Season6 the 16th of the 6th month Last Season7</p>
+<p>6-7 months</p>
+<p>27-88-9 Long Season P. 86. Pravarana is the closing ceremony of the Varsha residence, lasting only<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">4</a></sup><sup id="fnref:p289-2"><a class="footnote-ref" href="#fn:p289-2">5</a></sup><sup id="fnref:p289-3"><a class="footnote-ref" href="#fn:p289-3">6</a></sup><sup id="fnref:p289-4"><a class="footnote-ref" href="#fn:p289-4">7</a></sup><sup id="fnref:p289-5"><a class="footnote-ref" href="#fn:p289-5">8</a></sup><sup id="fnref:p289-6"><a class="footnote-ref" href="#fn:p289-6">9</a></sup><sup id="fnref:p289-7"><a class="footnote-ref" href="#fn:p289-7">10</a></sup><sup id="fnref:p289-8"><a class="footnote-ref" href="#fn:p289-8">11</a></sup></p>
+<p>one day. It is also an occasion for giving presents to the priests.</p>
+<p>See</p>
+<p>Mahâvagga IV. Pâli, pavâranâ (f.). P. 95, l. 16. 'Two dozen years' is 'two Chi' in Chinese. Chi generally means twelve; if so here, it will be twenty-four years. We have only twenty years from 671 till 692, when he sent the Record. Chi is also used for ten, and so here; and it is 'two decades,' or 'two rounds.' Compare p. 4, l. 18; he uses 'eight decades' (Chi) for the Buddha's age, who is said to have lived eighty-one years. P. 100, n. 3. Compare the Ekasatakarman (No. 1131), bk. i, fol. 9 (Bodl. Library), where the way of measuring the shadow is explained at length. P. 102, nn. 1, 3. The three seasons are otherwise enumerated : 1. Hemanta (winter):</p>
+<p>2. Grîshma (summer); 3. Varsha (rain). P. 108, n. 1. Compare the eight Stûpas in Mahâparinib.-sutta (towards the end), and Csoma, Asiatic Researches, vol. xx, pp. 296, 315. P. 110, n. I. Kâsyapa's measure of Nishidana agrees with that of the Pâtimokkha</p>
+<p>VII, Pâkittiyâ 89. He takes Sugata-vidatthi as the 'Buddha's span,' as in Dickson's translation (J. R. A. S., vol. viii, p. 118). James d'Alwis, the</p>
+<p>'Accepted Span' (J. A. S., Ceylon, 1874); compare S. B. E., vol. xiii, p. 8, note 2; p. 54, note 3. P. 114, n. 1. I-tsing's description of the Kankrama of Nalanda, where the Buddha used to take walks (Chavannes, Memoirs, p. 96) :- 'Au centre est un petit</p>
+<p>"Kaitya." De l'est de l'autel à l'angle de la salle, il y a l'emplacement d'un promenoir de Fo (Buddha); il est fait de rangées de briques; il est large d'environ deux coudées, long de quatorze ou quinze et élevé de plus de deux.</p>
+<p>Sur le promenoir on a façonné, avec de la chaux qu'on a laissée blanche, des représentations de fleur de lotus ; elles sent hautes d'environ deux coudées et larges de plus d'un pied; il y en a quatorze ou quinze; elles marquent les traces des pieds de Fo (Buddha).' P. 125, n. I. The eight kinds of Syrup (pâna) :-- I-tsing's explanation given in the Ekasata-</p>
+<p>The Pâli in Mahâvagga, bk. vi, 35, 6.</p>
+<p>karman, bk. vi. 1. Kokapâna.</p>
+<p>3. Kokapâna. 'The Koka is sour like Prunus mume</p>
+<p>The plantain syrup (Buddhaghosa and</p>
+<p>(plums), and in form like the pods of</p>
+<p>Profs. Oldenberg and Rhys Davids).</p>
+<p>Gleditchia sinensis, Lam. The Koka</p>
+<p>Koka may also be cocoa-nut or plant (or tree) is also called "Tancinnamon, according to Böhtlingk da-lî" (Tandulîya? or perhaps for and Roth, s. v.</p>
+<p>Kadalî; so Buddhaghosa: Kokapânan ti atthika-kadali-phalehi katapânam). The pericarp is one or two finger-breadths in width, and three or four inches in length. Indians eat it regularly (perpetually).'</p>
+<p>22I I-tsing's explanation given in the Ekasata-</p>
+<p>The Pâli in Mahâvagga, bk. vi, 35, 6.</p>
+<p>karman, bk. vi. 2. Mokapâna.</p>
+<p>4. Mokapâna. ' The Moka is proper banana (or plan-</p>
+<p>Moka-pânan ti anatthikehi kadalitain; Chinese, Pa-chiao); when we phalehi kata-pânam (Buddhaghosa).</p>
+<p>put a little pepper on the fruit and</p>
+<p>This is also the plantain-tree, but press it hard with the fingers, it there seems to be some difference changes itself into fluid.'</p>
+<p>between Moka and Koka with regard to seed (Atthika). 3. Ku-la-ka-pâna (Kolaka, 'black pep-</p>
+<p>(1). Ambapâna (mango).</p>
+<p>I, 2, 5, 7 of the Pâli have no corre- 'The fruit is like the sour date (i.e.</p>
+<p>sponding names in I-tsing's list.</p>
+<p>wild spinous date, a variety of Zizyphus vulgaris, Lam.).' 4. Asvatthapâna.</p>
+<p>(2). Gambupâna (rose-apple). 'This is the Bodhi-tree; the syrup is prepared from the fruit of the Bodhi-tree.' 5. Udumbarapâna.</p>
+<p>(5). Madhupâna (honey). 'Its fruit is like Li (Prunus communis,</p>
+<p>Huds.; a plum).' (Phonetically it can also stand for Utpala, 'lily;' we have in Pâli Sâlûka,</p>
+<p>'water-lily,' but I-tsing says the 'fruit,'</p>
+<p>not the 'root.') 6. Parûsakapâna.</p>
+<p>8. Phârusakapâna. ' Its fruit is like Ying-yü (Vitis labrusca,</p>
+<p>This is the Grewia Asiatica of Linnaeus.</p>
+<p>L., a kind of wild grape-vine).'</p>
+<p>See Böhtlingk-Roth, s. v. Parûsaka</p>
+<p>(Oldenberg and Rhys Davids).</p>
+<p>6. Muddikâpâna. 7. Mridhvikâpâna.</p>
+<p>The grape-juice. 'This is the syrup prepared from the grapes.'</p>
+<p>(7). Sâlûkapâna (root of the water-lily). 8. Khargûrapâna. 'It is like a small date in its shape.</p>
+<p>It tastes bitter but somewhat sweet.</p>
+<p>It comes mostly from Persia, but grows also in the Madhyadesa (India), but that which grows in India tastes somewhat differently. The tree grows wild (independently), and resembles I-tsing's explanation given in the Ekasata-</p>
+<p>The Pâli in Mahâvagga, bk. vi, 35, 6.</p>
+<p>karman, bk. vi.</p>
+<p>(Trachycarpus excelsa, Tsung-lü Thbg., a species of palm). It bears fruit abundantly. When it was brought to P'an-yü (Kwang-tung) people called it "Persian date" (compare 11,623 Giles). It tastes much like a dried persimmon (Diospyros kaki, L. F., or date plum, often called "China fig")." (Khargûra is the wild date-palm tree, Phoenix sylvestris.)</p>
+<p>I-tsing further explains the five fruits allowed by the Buddha in the Ekasatakarman (Nanjio's Catal., No. 1131), bk. v, p. 69, of the Japanese edition :-</p>
+<p>(4) Marika.</p>
+<p>(1) Harîtaka.</p>
+<p>(5) Pippalî (not Pippala, as in Mahâvagga</p>
+<p>(2) Vibhîtaka.</p>
+<p>(3) Âmalaka.</p>
+<p>VI, 6, 1).</p>
+<p>These five agree perfectly with those given in Mahâvagga VI, 6, 1. P. 127, n. I. The eight sections of Medicine which I-tsing describes are no doubt the eight divisions of the Âyur-veda. He mentions an epitomiser of these divisions, who seems to have been a famous physician and contemporary of I-tsing (or just before I-tsing). This epitomiser may be Susruta, who calls himself a disciple of Dhanvantari, one of the Nine Gems in the Court of Vikramâditya.</p>
+<p>Prof. Wilson says in his Works, vol. iii, p. 274 :--</p>
+<p>'The Âyur-yeda, which originally consisted of one hundred sections, of a thousand stanzas each, was adapted to the limited faculties and life of man, by its distribution into eight subdivisions, the enumeration of which conveys to us an accurate idea of the subject of the Ars Medendi amongst the Hindus. The eight divisions are as follows :-- I. Sâlya (I-tsing's (I) cure of sores). The art of extracting extraneous substances, grass, earth, bone, &amp;c., accidentally introduced into the human body, and by analogy, the cure of all phlegmonoid tumours and abscesses. Salya means a dart or arrow. II. Sâlâkya (I-tsing's (2) art of acupuncture). The treatment of external organic affections or diseases of the eyes, ears, nose, &amp;c. It is derived from Salâkâ, "a thin and sharp instrument," and is borrowed from the generic name of the slender probes and needles used in operation on the parts affected.</p>
+<p>The above two divisions constitute the surgery of modern schools. III. Kâya-kikitsâ (I-tsing's (3) treatment of the diseases of the body). The application of the Ars Medendi (Kikitsâ) to the body in general (Kâya).</p>
+<p>It forms what we mean by the science of medicine. IV. Bhûta-vidyâ (I-tsing's (4) treatment of demoniac disease). The restoration of the faculties from a disorganised state induced by demoniacal possession. The art vanished before the diffusion of knowledge, but it formed a very important branch of medical practice through all the schools,</p>
+<p>Greek, Arabic, or European. V. Kaumâra-bhritya (I-tsing's (6) treatment of the diseases of children). The care of infancy, comprehending not only the management of children from their birth, but the treatment of irregular lactic secretion, and puerperal disorders in mothers and nurses. VI. Agada (I-tsing's (5) Agada medicine). The administration of antidotes - a subject which, as far as it rests upon scientific principles, is blended with our medicine and surgery. VII. Râsâyana (I-tsing's (7) application of the means of lengthening one's life). Chemistry, or more correctly alchemy, as the chief end of the chemical combinations it describes, and which are mostly metallurgic, is the discovery of the universal medicine-the elixir that was to render health permanent, and life perpetual. VIII. Vâgîkarana (I-tsing's (8) methods of invigorating the legs and body). Promotion of the increase of the human race-an illusory research, which, as well as the preceding, is not without its parallel in ancient and modern times.'</p>
+<p>Prof. Wilson further remarks :- 'We have, therefore, included in these branches all the real and fanciful pursuits of physicians of every time and place. Susruta, however, confines his own work to the classes Salya and Sâlâkya or surgery; although, by an arrangement not uncommon with our own writers, he introduces occasionally the treatment of general diseases and the management of women and children when discussing those topics to which they bear relation.' (See Wilson's Works, vol. iii, p. 276.) P. 164, n. I. Visvamtara-sudâna. Prof. H. Kern wrote to me in answer to my inquiry about the name :- 'I have not met with Sudâna as a name or surname of Visvamtara, neither in Sanskrit nor in Pâli sources. Even the word as an appellative, a Bahuvrîhi compound, though explainable, is unknown to me. P. 169, n. 3. As the statement that a Nestorian Missionary was translating a Buddhist Sûtra will probably surprise my readers, I think it best to give a full account of the fact from a Buddhist book. It is indeed curious to find the name of MESSIAH in a Buddhist work, though the name comes in quite accidentally. The book is called 'The New Catalogue of the Buddhist Books compiled in the Chêng Yüan Period' (A.D. 785-804), in the new Japanese edition of the Chinese Buddhist Books (Bodleian Library, Jap. 65 DD, 結六, p. 73: this book is not in Nanjio's Catalogue). The seventeenth volume (p. 73) gives the story, which runs as follows :---<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">12</a></sup><sup id="fnref:p294-2"><a class="footnote-ref" href="#fn:p294-2">13</a></sup><sup id="fnref:p294-3"><a class="footnote-ref" href="#fn:p294-3">14</a></sup><sup id="fnref:p294-4"><a class="footnote-ref" href="#fn:p294-4">15</a></sup></p>
+<p>225 rather ancient Siddha-mâtrikâ script, somewhat similar to that of the Horiuzi palm-leaves (see Anecdota Oxoniensia, Aryan Series, vol. i, pt. 3), but perhaps 100-150 years later (A. D. 700-750; the original palm-leaves date A. D. 600): and that the copyist had no notion of what he wrote. The names of the cases in Pâzini are:- I. Nom. Prathamâ (the first).</p>
+<p>5. Abl. Apâdâna, Pañkamî, 2. Acc. Karman, Dvitiyâ.</p>
+<p>6. Gen. Shashthî (the sixth). 3. Inst. Karana, Tritîyâ.</p>
+<p>7. Loc. Adhikarana, Saptamî. 4. Dat. Sampradâna, Katurthî.</p>
+<p>8. Voc. (a nom.) Âmantrita. The case-relations in Kakkâyana's Grammar (Senart, Kando VI) :- 2. Kammam (or by some, Upayoga).</p>
+<p>5. Apâdânam (or by some, Nissakka). 3. Karanam.</p>
+<p>6. Sâmî. 4. Sampadânam.</p>
+<p>7. Okâso or Avakâso (or by some.</p>
+<p>Bhummo). P. 180, n. 3. That the Pei-na of I-tsing would probably be a grammatical work called Bedà was pointed out to me by Professor G. Bühler. I add here his note to me, dated October 9, 1895:- 'There is a title in Sanskrit which would correspond to your "Pe-na," "Pe-ma," or "Pi-da," and that is Boda. A work of this name, Beda-vritti (बेडावृत्ति), is mentioned in Mr. S. K. Bhandarkar's Catalogue of the MSS. in the Deccan College, Bombay, 1888, p. 146, No. 381, and in Aufrecht's Catalogus Catalogorum, p. 198, under Ganmambhodhi (meaning "the ocean of birth," and the commentary is appropriately called Bedâ-vritti, i.e. "the boat-commentary," to cross the ocean). 'Now Beda is the same as Veda, and means "a boat" (see BW. sub voce), or as much as Naukâ, which again is a very common title for Sanskrit works, as you may see from the Catalogus Catalogorum. I think this is the Sanskrit equivalent of the mysterious Pe-na or Pe-da. But, of course, I do not know what Bhartrihari's "boat" was. I-tsing's description of it is very vague—as vague as most of his descriptions, which make me doubt that he ever read the works he mentions. G. B.' P. 181, l. 12. Sthiramati and Sthitamati. There seems to be a certain confusion between the two names on the part of Chinese translators. In Hiuen Thsang, Sthiramati is Kien-hui and Sthitamati An-hui. I-tsing here has An-hui, but it seems to be meant for Sthiramati (so also Kasawara and Fujishima). Sthiramati and Gunamati are often (if not always) mentioned together. Both were in Nâlanda (Mémoires, liv. ix, p. 46); a monastery in Valabhî was inhabited by the two (Mémoires, liv. xi, p. 164). In a Valabhî grant published by Prof. Bühler (Ind. Ant., 1877, p. 91), the grantee is the monastery Srî Bappapâda (l. c., 1878, p. 80), built by hat{A}kârya Bhadanta Sthiramati; and Prof. Bühler thinks that it must be the same monastery as that mentioned by Hiuen Thsang. The Life of Buddha, by Ratnadharmarâga (compiled 1734, a translation by Schiefner, 1848), mentions Sthiramati as Asanga's pupil, and Gunamati as that of Vasubandhu. This again makes the two contemporaries. In our Record also the two are put together (if our restoration be correct). So far all is in harmony. In the Chinese Pitaka, Kiuen-hui's work was translated as early as A. D. 397-439 (No. 1243). As the two names have a somewhat similar meaning and sound, there seems to have arisen a confusion, and it<sup id="fnref:p296-1"><a class="footnote-ref" href="#fn:p296-1">16</a></sup></p>
+<p><em>Scan pages 287–296 of the <a href="https://archive.org/details/recordofbuddhist00ichi">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p288-1">
+<p>Davids - Oldenberg: vest. ubhanâbhi tassa patikkhâdanatthâya (Vinaya-pi/aka IV, p. 345).&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-2">
+<p>A 'second undergarment ' in Chinese. The 'house dress'? (Davids-Oldenberg).&#160;<a class="footnote-backref" href="#fnref:p288-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-3">
+<p>Mahâvagga VIII, 17, 1; Pâtimokkha, Pâkittiya 90. It is four spans by two spans, sometimes called Vanabandhanakola, Mahâv. VI, 14, 5.&#160;<a class="footnote-backref" href="#fnref:p288-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>The 'robes for the rainy season.'&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-2">
+<p>Mahâvagga VIII, 20, 1. This is a piece of cloth requisite (for making water-strainers or bags), but it seems to take the place of 'bheshaga-parishkâra-kîvara' of I-tsing.&#160;<a class="footnote-backref" href="#fnref:p289-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-3">
+<p>The bed-covering or cushion to sit on.&#160;<a class="footnote-backref" href="#fnref:p289-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-4">
+<p>Prof. Max Müller, Veda-samhitâ IV, p. xxxv.&#160;<a class="footnote-backref" href="#fnref:p289-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-5">
+<p>See above, pp. 101, 102.&#160;<a class="footnote-backref" href="#fnref:p289-5" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-6">
+<p>The earlier period of the Varsha. So also in Mahâvagga III, 2, 2 : 'The earlier time for entering upon the Vassa is the day after the Asâlha full moon.'&#160;<a class="footnote-backref" href="#fnref:p289-6" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-7">
+<p>The later period of the Varsha. Mahâvagga : 'The later period (for entering upon the Vassa) is a month after the Âsâl/ka full moon.' For the connection of the double period with that of the Brâhmanas and Sûtras, see S. B. E., vol. xiii, p. 300, note.&#160;<a class="footnote-backref" href="#fnref:p289-7" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-8">
+<p>The ceremony of the Kathina-astara is on the 16th of the 8th moon. Further, see Mahâvagga VII, 1, 3, note.</p>
+<p>Ff2&#160;<a class="footnote-backref" href="#fnref:p289-8" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>Pragña, a Sramana of Kapisa in N. India, came to China viâ Central India, Simhala (Ceylon), and the Southern Sea (Sumatra, Java, &amp;c.), for he heard that Mañgusrî was in China. He arrived at Canton (Kwang-tung). In the third year of the Chien Chung period (A.D. 782) he came to the Upper Province (North). In the second year of the Chêng Yüan period (A.D. 786) he met a relation of his, who came to China before him. 'He translated, together with King-ching, a priest from Persia named Adam, who was in the monastery of Tâ-ch'in (Syria), the Shatpâramitâ-sûtra from a Mongolian text. They finished seven volumes. But at that time Pragila was not acquainted with the Mongolian language, nor did he understand the language of T'ang (Chinese). King-ching (Adam) did not know the Brahma language (Sanskrit), nor was he versed in the teaching of the Sâkya (Buddha). Though they pretended to be translating the text, yet they could not, in reality, obtain a half of its precious (meanings). They were seeking vainglory privately, and wrongly trying their luck. Some people presented a memorial (to the Imperial Court) accusing them of this fact; the will of the accusers was done. The Emperor (Tê-tsung), who was intelligent, wise, and accomplished, who revered the Canon of the Sâkya (Buddha), examined what they had translated, and found that the principles contained in it were obscure and the wording was rough.&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-2">
+<p>Moreover, the Sanghârâma of the Sâkya and the monastery of Tâ-ch'in (Syria) differ much in their customs, and their religious practices are entirely opposed to each other. King-ching (Adam) ought to hand down the teaching of MESSIAH (Mi-shi-ho)2, and the Sâkyaputriya-Sramanas should propagate the Sûtras of the Buddha. It is to be wished that the boundaries of the doctrines may be made distinct, and the followers may not intermingle. The right must remain away from the wrong, just as the rivers Ching and Wei flow separately.' For Adam and his famous monument, see Dr. Legge's Christianity in China in the Seventh and Eighth Centuries (Clarendon Press). P. 173, n. 4. I meant to give here Kâsyapa's Devanâgarî for all these names, and his explanations of their meanings, but I omit them for the present, hoping to get a better MS. of the commentary in time. As to the style of the Devanâgarî characters, Prof. Bühler thinks that they are very bad corruptions of a model in&#160;<a class="footnote-backref" href="#fnref:p294-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-3">
+<p>Hereafter the sentences seem to be a part of the imperial edict.&#160;<a class="footnote-backref" href="#fnref:p294-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-4">
+<p>彌 尸 詞 in Chinese.&#160;<a class="footnote-backref" href="#fnref:p294-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-1">
+<p>is advisable to take I-tsing's An-hui as Sthiramati, as it appears with Gunamati</p>
+<p>in this as in the other accounts. But it is also possible that Sthitamati was</p>
+<p>a contemporary of these two. Compare Târanâtha's Buddhismus, p. 160. P. 196, Il. 1 and 3. The would-be Bodhisattva who gave away his son and daughter</p>
+<p>is Visvântara (Vessantara, known as Sudâna in Chinese). See Kern's Gâtaka-</p>
+<p>målå IX ; Hardy's Manual of Buddhism, p. 120 ; Kariyapitaka, No. 9. The</p>
+<p>story of giving away the eyes, &amp;c., is told in the Sibi-gâtaka (Kern, l. c., p. 9);</p>
+<p>Fausböll, Gâtaka, vol. iv, No. 499, p. 402. P. 198, ll. 7-9. For 'one who offered his body to a hungry tiger,' see the Vyâghrî-</p>
+<p>gâtaka (Kern, Gâtakamâlâ, p. 2), and in the Chinese translation (No. 1312),</p>
+<p>vol, i, p. 3 a. For 'one who saved a living pigeon,' see the Sibi-gâtaka, p. 6 a,</p>
+<p>in the Chinese text (l. c.); the Sanskrit text is quite different from the Chinese.</p>
+<p>CORRIGENDA. Page 5, line 17. Read ' Prince Mâra' for ' Prince of Mâra.' P. 7, l. 16. Read 'tâ-chung-pu' for 'tâ-sêng-pu.' P. 9, l. 13. For 'Tu-fan' read 'T'u-fan'; this aspiration seems to be important, as the original is a derivative of 'T'ub' with 'P'od,' both meaning 'be able.' Mongol., 'T'übet' (so pronounced); Marco Polo, 'Thebeth'; Chinese, 'T'u-po-t'o,' 'T'u-p'o,' or 'T'u-fan.' Giles gives 'Turfan' for 'T'u-fan' (see his Dictionary, No. 3383), but here it is Tibet, because I-tsing often mentions in his Memoirs the Chinese princess who married Sron-tsan-gam-po, king of Tibet in his time, and calls her 'T'u-fan-kung-chu,' Chavannes, Memoirs, p. 50 [Skt.] 18, 19); the Chinese, vol. i, p. 9 b. P. 17, l. 16. Read 'Kukkuta' for 'Kukuta.' P. 35, note I. Omit 'weekly.' P. 91, 1. 26. Read '-kutî' for '-kutî.' P. 118, l. 7. Read 'A-shê-li' for 'Â-shao-li.' P. 165, l. 7 from bottom. Read ' Dharmaraksha' for 'Sanghavarman.' P. 180, l. 18. Read 'Bedâ or Vedâ' for 'Beaa or Veda.'&#160;<a class="footnote-backref" href="#fnref:p296-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="names-of-the-books-which-are-referred-to-in-i-tsing-s-works.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Names of the Books which are Referred to in I-Tsing&#39;s Works, but not found in the India Office Collection">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Names of the Books which are Referred to in I-Tsing's Works, but not found in the India Office Collection
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: Index">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Index
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
